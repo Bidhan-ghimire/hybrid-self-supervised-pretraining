@@ -3,6 +3,7 @@
 [![GitHub clones since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/hybrid-self-supervised-pretraining/clones.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/hybrid-self-supervised-pretraining)
 [![Unique cloners over 14 days](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/hybrid-self-supervised-pretraining/cloners.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/hybrid-self-supervised-pretraining)
 [![Repository views since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/hybrid-self-supervised-pretraining/views.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/hybrid-self-supervised-pretraining)
+[![I used this research](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/hybrid-self-supervised-pretraining/used.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/issues/1#issuecomment-7968586223 "Add a public thumbs-up reaction to this project's comment")
 
 ![The model matches a half-masked image from camera 3 to views from cameras 2 and 5 and reconstructs the hidden patches. YOLOv8l uses the pretrained backbone to detect cotton bolls.](figures/figure-1-hybrid-workflow.png)
 
