@@ -1,5 +1,9 @@
 # Beyond Contrastive Learning: Hybrid Self-Supervised Pretraining for Cotton Boll Detection
 
+[![GitHub clones since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/hybrid-self-supervised-pretraining/clones.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/hybrid-self-supervised-pretraining)
+[![Unique cloners over 14 days](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/hybrid-self-supervised-pretraining/cloners.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/hybrid-self-supervised-pretraining)
+[![Repository views since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/hybrid-self-supervised-pretraining/views.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/hybrid-self-supervised-pretraining)
+
 ![The model matches a half-masked image from camera 3 to views from cameras 2 and 5 and reconstructs the hidden patches. YOLOv8l uses the pretrained backbone to detect cotton bolls.](figures/figure-1-hybrid-workflow.png)
 
 *Figure 1. With half of the camera 3 image masked, the model learns to match it to the views from cameras 2 and 5 and reconstruct the hidden patches. We then transfer the pretrained backbone to YOLOv8l to detect cotton bolls.*
